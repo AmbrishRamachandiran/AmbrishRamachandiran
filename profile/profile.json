@@ -1,0 +1,41 @@
+{
+  "_help": "Edit this file, then run: python profile/render.py. Anything marked TODO is a placeholder that will show on your cards until you replace it.",
+  "username": "AmbrishRamachandiran",
+  "name": "",
+  "roles": [
+    "Senior Backstage Developer",
+    "Platform Engineer @ Infosys",
+    "Internal Developer Platforms",
+    "CNCF Backstage contributor"
+  ],
+  "location": "Bengaluru, Karnataka, India",
+  "college": "",
+  "college_years": "",
+  "learning": "Platform architecture & developer advocacy",
+  "status": "shipping golden paths",
+  "orbit": ["backstage", "react", "typescript", "nodedotjs", "kubernetes", "docker", "graphql", "git"],
+  "stack": [
+    {"title": "LANGUAGES & UI", "color": "#FF8A3D",
+     "items": ["typescript", "javascript", "react", "nextdotjs", "html5", "css", "sass", "tailwindcss", "mui", "webpack", "storybook", "figma"]},
+    {"title": "PLATFORM & BACKEND", "color": "#FFD45C",
+     "items": ["backstage", "nodedotjs", "express", "graphql", "postgresql", "mongodb", "redis", "python", "go", "springboot", "jest", "postman"]},
+    {"title": "CLOUD & DEVOPS", "color": "#8FD694",
+     "items": ["docker", "kubernetes", "helm", "argo", "githubactions", "jenkins", "prometheus", "grafana", "git", "gitlab", "linux", "googlecloud"]}
+  ],
+  "about": [
+    ["Hey! Who's this?", "I'm Ambrish, a Senior Backstage Developer & Platform Engineer at Infosys, based in Bengaluru."],
+    ["What do you build?", "Internal Developer Platforms on Backstage: plugins, templates and golden paths that make shipping boring (the good kind)."],
+    ["Open source?", "Yes! I contribute to CNCF Backstage and I'm a Certified Backstage Associate."],
+    ["What's next?", "7+ years in, going deeper on platform architecture and helping teams actually adopt their IDP. Happy to talk shop."]
+  ],
+  "projects": [],
+  "_projects_help": "Leave projects empty to use your 4 pinned repos automatically, or list up to 4 objects: {name, description, url, language, tech: [icon slugs]}.",
+  "coding": [],
+  "_coding_help": "Empty hides the Competitive Programming card. To show it, add up to 4 entries like {\"icon\": \"leetcode\", \"name\": \"LeetCode\", \"solved\": 320, \"goal\": 500, \"detail\": \"rating 1650\", \"sample\": false}.",
+  "links": [
+    {"icon": "github", "label": "GitHub", "url": "https://github.com/AmbrishRamachandiran"}
+  ],
+  "_links_help": "Add more buttons (max 7) with icons gmail, linkedin, leetcode, codechef, geeksforgeeks, hackerrank, e.g. {\"icon\": \"linkedin\", \"label\": \"LinkedIn\", \"url\": \"https://www.linkedin.com/in/<you>\"}.",
+  "exclude_languages": [],
+  "footer": "Thanks for stopping by — let's build something that scales."
+}
