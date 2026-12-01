@@ -21,8 +21,8 @@
 
 <img src="profile/cards/achievements.svg" width="100%" alt="GitHub achievements">
 
-<a href="https://github.com/AmbrishRamachandiran"><img src="profile/cards/project-1.svg" width="49%" alt="backstage-golden-paths"></a> <a href="https://github.com/AmbrishRamachandiran"><img src="profile/cards/project-2.svg" width="49%" alt="idp-scorecards"></a>
-<a href="https://github.com/AmbrishRamachandiran"><img src="profile/cards/project-3.svg" width="49%" alt="k8s-plugin-kit"></a> <a href="https://github.com/AmbrishRamachandiran"><img src="profile/cards/project-4.svg" width="49%" alt="platform-docs-site"></a>
+<a href="https://github.com/AmbrishRamachandiran/backstage"><img src="profile/cards/project-1.svg" width="49%" alt="backstage"></a> 
+ 
 
 <a href="https://github.com/AmbrishRamachandiran"><img src="profile/cards/btn-github.svg" width="13.4%" alt="GitHub"></a>
 
